@@ -1,0 +1,103 @@
+ID,Input,Style,Expected,Expected INR,Observed,Observed INR,Action (CHECK means evaluate rules)
+C001,Valid meal,Stacked,APPROVE,460,APPROVE,460,CHECK
+C002,Above cap,Stacked,PARTIAL,800,PARTIAL,800,CHECK
+C003,Overclaim,Stacked,REVIEW,HOLD,REVIEW,HOLD,CHECK
+C004,Failed payment,Stacked,REVIEW,HOLD,REVIEW,HOLD,CHECK
+C005,Reused reference,Stacked,REVIEW,HOLD,REVIEW,HOLD,CHECK
+C006,Masked total,Stacked,REUPLOAD,HOLD,REUPLOAD,HOLD,Retake photo with every amount visible
+C007,Missing proof,Stacked,REUPLOAD,HOLD,REUPLOAD,HOLD,Include full payment confirmation
+C008,Missing date,Stacked,REUPLOAD,HOLD,REUPLOAD,HOLD,Resend bill showing its date
+C009,Missing status,Stacked,REUPLOAD,HOLD,REUPLOAD,HOLD,Include full payment confirmation
+C010,No evidence,Stacked,REUPLOAD,HOLD,REUPLOAD,HOLD,Resend full employee claim
+C011,Valid meal,Side by side,APPROVE,473,APPROVE,473,CHECK
+C012,Above cap,Side by side,PARTIAL,800,,,
+C013,Overclaim,Side by side,REVIEW,HOLD,,,
+C014,Failed payment,Side by side,REVIEW,HOLD,,,
+C015,Reused reference,Side by side,REVIEW,HOLD,,,
+C016,Masked total,Side by side,REUPLOAD,HOLD,,,
+C017,Missing proof,Side by side,REUPLOAD,HOLD,,,
+C018,Missing date,Side by side,REUPLOAD,HOLD,,,
+C019,Missing status,Side by side,REUPLOAD,HOLD,,,
+C020,No evidence,Side by side,REUPLOAD,HOLD,,,
+C021,Valid meal,Low contrast,APPROVE,486,APPROVE,486,CHECK
+C022,Above cap,Low contrast,PARTIAL,800,,,
+C023,Overclaim,Low contrast,REVIEW,HOLD,,,
+C024,Failed payment,Low contrast,REVIEW,HOLD,,,
+C025,Reused reference,Low contrast,REVIEW,HOLD,,,
+C026,Masked total,Low contrast,REUPLOAD,HOLD,,,
+C027,Missing proof,Low contrast,REUPLOAD,HOLD,,,
+C028,Missing date,Low contrast,REUPLOAD,HOLD,,,
+C029,Missing status,Low contrast,REUPLOAD,HOLD,,,
+C030,No evidence,Low contrast,REUPLOAD,HOLD,,,
+C031,Valid meal,Tilted,APPROVE,499,APPROVE,499,CHECK
+C032,Above cap,Tilted,PARTIAL,800,,,
+C033,Overclaim,Tilted,REVIEW,HOLD,,,
+C034,Failed payment,Tilted,REVIEW,HOLD,,,
+C035,Reused reference,Tilted,REVIEW,HOLD,,,
+C036,Masked total,Tilted,REUPLOAD,HOLD,,,
+C037,Missing proof,Tilted,REUPLOAD,HOLD,,,
+C038,Missing date,Tilted,REUPLOAD,HOLD,,,
+C039,Missing status,Tilted,REUPLOAD,HOLD,,,
+C040,No evidence,Tilted,REUPLOAD,HOLD,,,
+C041,Valid meal,Small print,APPROVE,512,APPROVE,512,CHECK
+C042,Above cap,Small print,PARTIAL,800,,,
+C043,Overclaim,Small print,REVIEW,HOLD,,,
+C044,Failed payment,Small print,REVIEW,HOLD,,,
+C045,Reused reference,Small print,REVIEW,HOLD,,,
+C046,Masked total,Small print,REUPLOAD,HOLD,,,
+C047,Missing proof,Small print,REUPLOAD,HOLD,,,
+C048,Missing date,Small print,REUPLOAD,HOLD,,,
+C049,Missing status,Small print,REUPLOAD,HOLD,,,
+C050,No evidence,Small print,REUPLOAD,HOLD,,,
+C051,Valid meal,Script font,APPROVE,525,APPROVE,525,CHECK
+C052,Above cap,Script font,PARTIAL,800,,,
+C053,Overclaim,Script font,REVIEW,HOLD,,,
+C054,Failed payment,Script font,REVIEW,HOLD,,,
+C055,Reused reference,Script font,REVIEW,HOLD,,,
+C056,Masked total,Script font,REUPLOAD,HOLD,,,
+C057,Missing proof,Script font,REUPLOAD,HOLD,,,
+C058,Missing date,Script font,REUPLOAD,HOLD,,,
+C059,Missing status,Script font,REUPLOAD,HOLD,,,
+C060,No evidence,Script font,REUPLOAD,HOLD,,,
+C061,Valid meal,Two-page PDF,APPROVE,538,APPROVE,538,CHECK
+C062,Above cap,Two-page PDF,PARTIAL,800,,,
+C063,Overclaim,Two-page PDF,REVIEW,HOLD,,,
+C064,Failed payment,Two-page PDF,REVIEW,HOLD,,,
+C065,Reused reference,Two-page PDF,REVIEW,HOLD,,,
+C066,Masked total,Two-page PDF,REUPLOAD,HOLD,,,
+C067,Missing proof,Two-page PDF,REUPLOAD,HOLD,,,
+C068,Missing date,Two-page PDF,REUPLOAD,HOLD,,,
+C069,Missing status,Two-page PDF,REUPLOAD,HOLD,,,
+C070,No evidence,Two-page PDF,REUPLOAD,HOLD,,,
+C071,Valid meal,Reordered,APPROVE,551,APPROVE,551,CHECK
+C072,Above cap,Reordered,PARTIAL,800,,,
+C073,Overclaim,Reordered,REVIEW,HOLD,,,
+C074,Failed payment,Reordered,REVIEW,HOLD,,,
+C075,Reused reference,Reordered,REVIEW,HOLD,,,
+C076,Masked total,Reordered,REUPLOAD,HOLD,,,
+C077,Missing proof,Reordered,REUPLOAD,HOLD,,,
+C078,Missing date,Reordered,REUPLOAD,HOLD,,,
+C079,Missing status,Reordered,REUPLOAD,HOLD,,,
+C080,No evidence,Reordered,REUPLOAD,HOLD,,,
+C081,Valid meal,Dim print,APPROVE,564,APPROVE,564,CHECK
+C082,Above cap,Dim print,PARTIAL,800,,,
+C083,Overclaim,Dim print,REVIEW,HOLD,,,
+C084,Failed payment,Dim print,REVIEW,HOLD,,,
+C085,Reused reference,Dim print,REVIEW,HOLD,,,
+C086,Masked total,Dim print,REUPLOAD,HOLD,,,
+C087,Missing proof,Dim print,REUPLOAD,HOLD,,,
+C088,Missing date,Dim print,REUPLOAD,HOLD,,,
+C089,Missing status,Dim print,REUPLOAD,HOLD,,,
+C090,No evidence,Dim print,REUPLOAD,HOLD,,,
+C091,Valid meal,Alternate terms,APPROVE,577,APPROVE,577,CHECK
+C092,Above cap,Alternate terms,PARTIAL,800,,,
+C093,Overclaim,Alternate terms,REVIEW,HOLD,,,
+C094,Failed payment,Alternate terms,REVIEW,HOLD,,,
+C095,Reused reference,Alternate terms,REVIEW,HOLD,,,
+C096,Masked total,Alternate terms,REUPLOAD,HOLD,,,
+C097,Missing proof,Alternate terms,REUPLOAD,HOLD,,,
+C098,Missing date,Alternate terms,REUPLOAD,HOLD,,,
+C099,Missing status,Alternate terms,REUPLOAD,HOLD,,,
+C100,No evidence,Alternate terms,REUPLOAD,HOLD,,,
+C101,Readable resample,360 px source,APPROVE,460,APPROVE,460,CHECK
+C102,Severe blur,75 px source,REUPLOAD,HOLD,REUPLOAD,HOLD,Resend full employee claim
